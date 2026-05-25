@@ -1,0 +1,19 @@
+项目名称：纸船邮差_给月亮的信
+
+生成参数：
+- steps: 30
+- guidance_scale: 6.0
+- 分辨率: 832x480
+- 帧数: 81
+- 帧率: 15
+- 随机种子基值: 2026
+
+分镜剧本：
+1. 分镜1
+Scene 1: The video is a vibrant and whimsical animation featuring a series of scenes with a playful and imaginative theme. It begins with a nighttime setting where colorful houses with red and blue roofs are under a starry sky. A character in a yellow hoodie is seen throwing a paper boat into the air, which then floats on a sea of clouds. cinematic video, coherent motion, subject consistency, natural lighting, detailed environment, stable composition, realistic texture, no subtitles, no watermark
+
+2. 分镜2
+Scene 2: The scene transitions to a bright, sunny day where the same character is now floating on a paper boat in the sky, surrounded by flying birds. The background features fluffy white clouds and a clear blue sky, creating a serene and dreamlike atmosphere. cinematic video, coherent motion, subject consistency, natural lighting, detailed environment, stable composition, realistic texture, no subtitles, no watermark
+
+3. 分镜3
+Scene 3: Finally, the video shifts back to a nighttime scene, but this time it's a different setting. A paper boat is seen floating on the water above a town at night, with a large, bright moon in the sky. The town is illuminated by warm lights from the buildings, adding a cozy and magical feel to the scene. The paper boat appears to be moving towards the moon, enhancing the sense of wonder and adventure throughout the video. cinematic video, coherent motion, subject consistency, natural lighting, detailed environment, stable composition, realistic texture, no subtitles, no watermark

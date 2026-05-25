@@ -1,0 +1,19 @@
+项目名称：城市切片_凌晨四点的面馆
+
+生成参数：
+- steps: 30
+- guidance_scale: 6.0
+- 分辨率: 832x480
+- 帧数: 81
+- 帧率: 15
+- 随机种子基值: 2026
+
+分镜剧本：
+1. 分镜1
+Scene 1: The video captures a series of scenes centered around a street food stall and a restaurant. The first scene shows a nighttime exterior of a food stall with the sign "Cumin Noodle" illuminated in red, indicating it is open for business. A person is seen inside the stall, preparing food, while steam rises from the counter, suggesting freshly cooked dishes. The surrounding area is dimly lit, with a car passing by on the street, adding to the urban atmosphere. cinematic video, coherent motion, subject consistency, natural lighting, detailed environment, stable composition, realistic texture, no subtitles, no watermark
+
+2. 分镜2
+Scene 2: The second scene transitions to the interior of a restaurant where three individuals are seated at a table, enjoying bowls of noodles. They appear engaged in conversation while eating, creating a warm and social ambiance. The restaurant has a cozy setting with wooden furniture and a casual dining vibe. cinematic video, coherent motion, subject consistency, natural lighting, detailed environment, stable composition, realistic texture, no subtitles, no watermark
+
+3. 分镜3
+Scene 3: The third scene returns to an exterior view, this time of a different restaurant at night. The establishment features large windows with neon signs, including one that reads "ZEN," and another with Chinese characters. The interior lights are visible through the windows, and a person can be seen walking past the restaurant, contributing to the lively street scene. The overall environment suggests a bustling urban nightlife with various dining options. cinematic video, coherent motion, subject consistency, natural lighting, detailed environment, stable composition, realistic texture, no subtitles, no watermark

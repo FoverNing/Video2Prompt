@@ -1,0 +1,7 @@
+{
+  "video_dir": "generated_videos/storyboard_shortfilm",
+  "output_dir": "v100/caption",
+  "count": 5,
+  "prompt": "描述视频内容（英文）",
+  "max_new_tokens": 512
+}

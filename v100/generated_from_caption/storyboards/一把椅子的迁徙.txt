@@ -1,0 +1,19 @@
+项目名称：一把椅子的迁徙
+
+生成参数：
+- steps: 20
+- guidance_scale: 6.0
+- 分辨率: 832x480
+- 帧数: 81
+- 帧率: 15
+- 随机种子基值: 2026
+
+分镜剧本：
+1. 分镜1
+Scene 1: The first scene captures a wooden chair placed on a cobblestone pavement, surrounded by fallen autumn leaves. The background includes a street with blurred advertisements and signs, suggesting an urban setting. The lighting is warm, indicating it might be late afternoon or early evening. cinematic video, coherent motion, subject consistency, natural lighting, detailed environment, stable composition, realistic texture, no subtitles, no watermark
+
+2. 分镜2
+Scene 2: The second scene transitions to an indoor setting with a single wooden chair positioned in front of large windows that look out onto a lush green landscape. The room appears to be dimly lit, creating a serene and contemplative atmosphere. cinematic video, coherent motion, subject consistency, natural lighting, detailed environment, stable composition, realistic texture, no subtitles, no watermark
+
+3. 分镜3
+Scene 3: The final scene shifts to an outdoor coastal environment where two wooden chairs are placed on a sandy beach facing the calm blue sea. The sky above is clear, and the horizon blends seamlessly with the water, evoking a sense of tranquility and solitude. Each scene emphasizes the chair as a symbol of solitude and reflection, set against contrasting backdrops that range from urban to natural settings. cinematic video, coherent motion, subject consistency, natural lighting, detailed environment, stable composition, realistic texture, no subtitles, no watermark

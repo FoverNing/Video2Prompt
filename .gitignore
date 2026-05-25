@@ -1,0 +1,27 @@
+.autodl/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+*.swp
+*.swo
+
+# Local models and archives
+model/
+MovieGenVideoBench.tar.gz
+
+# Generated videos and bulky artifacts
+*.mp4
+*.npy
+video-200/water_mark_out/
+video-200/wan_out_last100/
+video-200/eval_results/stream/features/
+video-200/eval_results/stream/prepared/
+v100/generated_videos/**/*.mp4
+v100/generated_from_caption/videos/**/*.mp4
+
+# Notebook and env leftovers
+.ipynb_checkpoints/
+.env
+*.env

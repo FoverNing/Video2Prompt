@@ -1,0 +1,16 @@
+{
+  "orig_dir": "video-200/water_mark_out",
+  "gen_dir": "video-200/wan_out_last100",
+  "count": 11,
+  "num_frames": 16,
+  "resize_width": 448,
+  "resize_height": 256,
+  "model": "dinov2",
+  "device": "cuda",
+  "stream_t": 0.04470704028471458,
+  "stream_f": 1.0,
+  "stream_d": 0.8181818181818182,
+  "metadata_path": "video-200/eval_results/stream/prepared_metadata.csv",
+  "feature_dir": "video-200/eval_results/stream/features",
+  "json_path": "video-200/eval_results/stream/stream_results.json"
+}

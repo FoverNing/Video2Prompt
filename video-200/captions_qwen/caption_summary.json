@@ -1,0 +1,7 @@
+{
+  "video_dir": "video-200/water_mark_out",
+  "output_dir": "video-200/captions_qwen",
+  "count": 200,
+  "prompt": "请详细描述这个视频，目标是让文生视频模型能够尽量准确地复现它。请涵盖主体、动作、镜头运动、场景、光线、风格和整体运动变化。",
+  "max_new_tokens": 256
+}

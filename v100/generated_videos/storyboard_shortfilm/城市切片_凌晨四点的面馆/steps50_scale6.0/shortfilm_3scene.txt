@@ -1,0 +1,3 @@
+file 'generated_videos/storyboard_shortfilm/城市切片_凌晨四点的面馆/steps50_scale6.0/scene_1.mp4'
+file 'generated_videos/storyboard_shortfilm/城市切片_凌晨四点的面馆/steps50_scale6.0/scene_2.mp4'
+file 'generated_videos/storyboard_shortfilm/城市切片_凌晨四点的面馆/steps50_scale6.0/scene_3.mp4'

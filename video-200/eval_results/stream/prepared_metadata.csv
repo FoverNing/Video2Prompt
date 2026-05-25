@@ -1,0 +1,12 @@
+index,sample_id,orig_video,gen_video,real_npy,fake_npy
+0,409,video-200/water_mark_out/409.mp4,video-200/wan_out_last100/409.mp4,video-200/eval_results/stream/prepared/real/vid_00000.npy,video-200/eval_results/stream/prepared/fake/vid_00000.npy
+1,409,video-200/water_mark_out/409.mp4,video-200/wan_out_last100/409_guidance6_backup_before_g7.mp4,video-200/eval_results/stream/prepared/real/vid_00001.npy,video-200/eval_results/stream/prepared/fake/vid_00001.npy
+2,409,video-200/water_mark_out/409.mp4,video-200/wan_out_last100/409_steps30_backup.mp4,video-200/eval_results/stream/prepared/real/vid_00002.npy,video-200/eval_results/stream/prepared/fake/vid_00002.npy
+3,419,video-200/water_mark_out/419.mp4,video-200/wan_out_last100/419.mp4,video-200/eval_results/stream/prepared/real/vid_00003.npy,video-200/eval_results/stream/prepared/fake/vid_00003.npy
+4,419,video-200/water_mark_out/419.mp4,video-200/wan_out_last100/419_existing_backup.mp4,video-200/eval_results/stream/prepared/real/vid_00004.npy,video-200/eval_results/stream/prepared/fake/vid_00004.npy
+5,419,video-200/water_mark_out/419.mp4,video-200/wan_out_last100/419_step30_scale7.0.mp4,video-200/eval_results/stream/prepared/real/vid_00005.npy,video-200/eval_results/stream/prepared/fake/vid_00005.npy
+6,419,video-200/water_mark_out/419.mp4,video-200/wan_out_last100/419_step30_scale9.0.mp4,video-200/eval_results/stream/prepared/real/vid_00006.npy,video-200/eval_results/stream/prepared/fake/vid_00006.npy
+7,419,video-200/water_mark_out/419.mp4,video-200/wan_out_last100/419_step50_scale5.0.mp4,video-200/eval_results/stream/prepared/real/vid_00007.npy,video-200/eval_results/stream/prepared/fake/vid_00007.npy
+8,419,video-200/water_mark_out/419.mp4,video-200/wan_out_last100/419_step50_scale7.0.mp4,video-200/eval_results/stream/prepared/real/vid_00008.npy,video-200/eval_results/stream/prepared/fake/vid_00008.npy
+9,431,video-200/water_mark_out/431.mp4,video-200/wan_out_last100/431.mp4,video-200/eval_results/stream/prepared/real/vid_00009.npy,video-200/eval_results/stream/prepared/fake/vid_00009.npy
+10,454,video-200/water_mark_out/454.mp4,video-200/wan_out_last100/454.mp4,video-200/eval_results/stream/prepared/real/vid_00010.npy,video-200/eval_results/stream/prepared/fake/vid_00010.npy

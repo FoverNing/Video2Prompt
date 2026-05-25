@@ -1,0 +1,19 @@
+项目名称：黑白默片_逃婚的气球
+
+生成参数：
+- steps: 30
+- guidance_scale: 6.0
+- 分辨率: 832x480
+- 帧数: 81
+- 帧率: 15
+- 随机种子基值: 2026
+
+分镜剧本：
+1. 分镜1
+Scene 1: The video begins with a black-and-white scene of a wedding procession in an old town square. A bride and groom are seen walking hand-in-hand, surrounded by bridesmaids and groomsmen in formal attire. The background features historic architecture with arched windows and a clock tower, adding to the traditional ambiance. cinematic video, coherent motion, subject consistency, natural lighting, detailed environment, stable composition, realistic texture, no subtitles, no watermark
+
+2. 分镜2
+Scene 2: The scene then transitions to a vibrant, colorfully edited shot where a man is holding a large box filled with colorful balloons. He appears to be in a public space, possibly a park or a street, with people around him. The balloons are bright and varied in color, creating a lively and cheerful atmosphere. cinematic video, coherent motion, subject consistency, natural lighting, detailed environment, stable composition, realistic texture, no subtitles, no watermark
+
+3. 分镜3
+Scene 3: Finally, the video shifts to a dramatic, high-contrast scene where a man in a suit is standing on top of a clock tower. The sky is dark, suggesting either early morning or late evening, and the crowd below is gathered, watching the man intently. The man seems to be performing some action or ritual atop the clock tower, which adds an element of mystery and intrigue to the scene. cinematic video, coherent motion, subject consistency, natural lighting, detailed environment, stable composition, realistic texture, no subtitles, no watermark

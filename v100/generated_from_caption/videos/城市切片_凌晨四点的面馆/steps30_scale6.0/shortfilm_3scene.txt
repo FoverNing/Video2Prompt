@@ -1,0 +1,3 @@
+file 'v100/generated_from_caption/videos/城市切片_凌晨四点的面馆/steps30_scale6.0/scene_1.mp4'
+file 'v100/generated_from_caption/videos/城市切片_凌晨四点的面馆/steps30_scale6.0/scene_2.mp4'
+file 'v100/generated_from_caption/videos/城市切片_凌晨四点的面馆/steps30_scale6.0/scene_3.mp4'

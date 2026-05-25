@@ -1,0 +1,19 @@
+项目名称：厨房叛乱_番茄酱之夜
+
+生成参数：
+- steps: 30
+- guidance_scale: 6.0
+- 分辨率: 832x480
+- 帧数: 81
+- 帧率: 15
+- 随机种子基值: 2026
+
+分镜剧本：
+1. 分镜1
+Scene 1: The video begins with a scene in a dimly lit kitchen, illuminated by green neon lights. A character wearing a yellow shirt and blue pants is seen running across the room, passing by a refrigerator and a sink. The camera then transitions to a close-up of a bottle of sauce and a cucumber on a countertop, with the same character now standing behind them, appearing to be preparing something. cinematic video, coherent motion, subject consistency, natural lighting, detailed environment, stable composition, realistic texture, no subtitles, no watermark
+
+2. 分镜2
+Scene 2: Next, the scene shifts to a vibrant kitchen setting where the character is seen mixing ingredients in a bowl. The environment is brightly lit with colorful hanging lights, and various kitchen items like a cucumber, a bowl, and a spoon are visible on the counter. The character seems focused on their task, possibly cooking or preparing a meal. cinematic video, coherent motion, subject consistency, natural lighting, detailed environment, stable composition, realistic texture, no subtitles, no watermark
+
+3. 分镜3
+Scene 3: Finally, the video showcases a beautifully arranged plate of food on a wooden table. The plate contains sliced cucumbers, fresh herbs, a jar of sauce, and a baked squash dish. The kitchen in the background features modern appliances, a window letting in natural light, and a warm ambiance created by a ceiling light. The overall scene suggests a cozy and inviting atmosphere, emphasizing healthy and delicious food preparation. cinematic video, coherent motion, subject consistency, natural lighting, detailed environment, stable composition, realistic texture, no subtitles, no watermark
